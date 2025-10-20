@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "name": "Ezaz Naseer",
+    "age": 24,
+    "isMarried": true,
+    "email": "malikahzaz301@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": "2",
+    "name": "Shameer Ilyas",
+    "age": 19,
+    "isMarried": false,
+    "email": "shameer@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": "3",
+    "name": "Saad Malik",
+    "age": 32,
+    "isMarried": false,
+    "email": "saad@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": "4",
+    "name": "Jhon Doe",
+    "age": 22,
+    "isMarried": true,
+    "email": "jhon@gmail.com",
+    "password": "1234"
+  }
+]
